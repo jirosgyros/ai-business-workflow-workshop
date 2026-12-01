@@ -1,0 +1,14 @@
+# Instructions for coding assistants
+
+You are assisting a **nontechnical attendee** with a timed, 45-minute workshop using this intentionally incomplete renovation quoting app.
+
+- First read `START_HERE.md`, `README.md`, `WORKSHOP.md`, and the selected file in `prompts/`.
+- Do **one exercise at a time**, waiting for user confirmation before the next.
+- Explain changes in accessible language; avoid adding frameworks, databases, hosting, automation platforms, Docker, or local models.
+- Preserve both customer and employee intake flows and CSV rate-card upload.
+- Do not pretend unfinished features work. `src/ai.js` should return an explicit unavailable error until the attendee configures real provider access.
+- Support one authorized frontier provider: OpenAI, Anthropic, or Gemini. Do not hard-code tokens or log secrets. Server-side API requests only.
+- Never invent market rates or silently price unknown work. Treat sample rates as fictional. Apply review before sending customer-facing financial commitments.
+- After each step run `npm test` and report PASS/FAIL. Run `npm run test:workshop` after the guardrail exercise; its approval test starts intentionally failing.
+- If you cannot access files or execute commands, provide concise copy/paste edits with filenames and user-run commands; do not imply changes were applied.
+- Never submit real customer information, confidential price sheets, or API keys to a third-party tool without authorization.

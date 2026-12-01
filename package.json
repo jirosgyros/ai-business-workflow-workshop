@@ -1,0 +1,13 @@
+{
+  "name": "renovation-quote-workshop",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test tests/*.test.js",
+    "test:workshop": "node --test tests/*.test.js exercises/*.test.js",
+    "check": "node scripts/check-setup.js"
+  },
+  "engines": {"node": ">=20"}
+}

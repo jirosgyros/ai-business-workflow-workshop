@@ -1,0 +1,1 @@
+Follow `/AGENTS.md` and `/START_HERE.md`. This is a novice-friendly guided 45-minute workshop. Work on **only the attendee's current exercise**, preserve running functionality, and test after each change. Never store API keys in code or add unrequested infrastructure. Do not complete the full repo in one go.
