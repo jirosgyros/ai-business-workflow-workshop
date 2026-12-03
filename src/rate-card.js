@@ -6,7 +6,7 @@ export const defaultRateCard = Object.freeze({
   plumbing: {label:'Plumbing relocation allowance', unit:'fixed', rate:2500},
   electrical: {label:'Electrical allowance', unit:'fixed', rate:950}
 });
-export const POLICY = Object.freeze({maxSelfApprovedDiscount:10,maxAreaSqFt:2000});
+export const POLICY = Object.freeze({maxSelfApprovedTotal:35000,maxAreaSqFt:2000});
 
 export function validateRateCard(card){
   if(!card || typeof card !== 'object' || Array.isArray(card))throw new Error('Rate card must be an object.');

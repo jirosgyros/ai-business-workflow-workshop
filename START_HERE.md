@@ -16,8 +16,8 @@ From this directory, run `npm run check`, then `npm start`, and open http://loca
 
 ## 4. Follow the prompts in order
 
-`prompts/00-orientation.md`, `01-interpret-in-chat.md`, `03-guardrails.md`, `05-test-improve.md`, `04-my-pricing-sheet.md`. Optional take-home: `01-connect-model.md` and `02-map-fields.md` (need an API key).
+`prompts/00-orientation.md`, `01-interpret-in-chat.md`, `03-guardrails.md`, `05-test-improve.md`, `04-my-pricing-sheet.md`. Want to build the whole app yourself from an empty folder? Use the prompts in [`prompts/from-scratch/`](prompts/from-scratch/README.md).
 
-**No API key needed.** The AI step happens in your own chat assistant. Connecting the app to a model API is an optional later exercise.
+**No API key needed.** The AI step is the assistant you are already working in. The app gives you a button that copies the prompt, and a box where you paste the assistant's answer.
 
 **Microsoft note:** GitHub Copilot *in VS Code* can edit code with supported agent/edit modes. Microsoft 365 Copilot chat may not have repository or terminal access. In that case paste the relevant prompt and file contents, ask for an exact patch, and manually apply it—or pair with a participant who has an IDE-based assistant. Do not assume all tools called Copilot can edit repositories.

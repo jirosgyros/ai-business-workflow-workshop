@@ -22,14 +22,14 @@ Limits at this level: five services, two units (`sqft` and `fixed`).
 
 ## Level 2: change a rule (one sentence, 10 minutes)
 
-Pick one rule from your business and write it as a sentence, for example "Discounts above 15% need the owner's approval."
+Pick one rule from your business and write it as a sentence, for example "Any quote over $50,000 needs the owner's approval."
 
-- Today the limit is 10%. It lives in one place, `POLICY.maxSelfApprovedDiscount` in `src/rate-card.js`.
-- Finish Prompt 03 first, so the app already flags discounts above the limit.
+- Today the limit is $35,000. It lives in one place, `POLICY.maxSelfApprovedTotal` in `src/rate-card.js`.
+- Finish Prompt 03 first, so the app already flags quotes above the limit.
 - Then paste this to your assistant:
 
 ```text
-Change the self-approved discount limit in src/rate-card.js from 10 to [YOUR NUMBER]. Add tests that check just below, exactly at, and just above the new limit, and update any existing tests that assumed the old limit of 10 (for example the 10 and 10.01 boundary test). Run npm test and show me the real output. Change nothing else except those tests.
+Change the self-approved quote limit (POLICY.maxSelfApprovedTotal) in src/rate-card.js from 35000 to [YOUR NUMBER]. Add tests that check just below, exactly at, and just above the new limit, and update any existing tests that assumed the old limit of 35000 (for example the kitchen 250 sq ft example). Run npm test and show me the real output. Change nothing else except those tests.
 ```
 
 ## Level 3: change what is being quoted (take-home)

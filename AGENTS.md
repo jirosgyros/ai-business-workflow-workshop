@@ -7,8 +7,9 @@ You are assisting a **workshop attendee** (a business owner who may be new to co
 - Do **one exercise at a time**, waiting for user confirmation before the next.
 - Explain changes in accessible language; avoid adding frameworks, databases, hosting, automation platforms, Docker, or local models.
 - Preserve both customer and employee intake flows and CSV rate-card upload.
-- Do not pretend unfinished features work. `src/ai.js` should return an explicit unavailable error until the attendee configures real provider access.
-- Support one authorized frontier provider: OpenAI, Anthropic, or Gemini. Do not hard-code tokens or log secrets. Server-side API requests only.
+- The app never calls an AI service and needs no API key. YOU are the AI step: when the attendee pastes customer notes with Prompt 01, answer with the summary and JSON block it asks for, and do not invent values (use null).
+- Do not pretend unfinished features work. The approval guardrail (`requiresApproval` in `src/pricing.js`) is deliberately unfinished until Prompt 03.
+- If the attendee wants to rebuild the whole app from nothing, use the prompts in `prompts/from-scratch/`, one at a time.
 - Never invent market rates or silently price unknown work. Treat sample rates as fictional. Apply review before sending customer-facing financial commitments.
 - After each step run `npm test` and report PASS/FAIL. Run `npm run test:workshop` too: its approval test fails until the guardrail exercise and should pass afterward.
 - If you cannot access files or execute commands, provide concise copy/paste edits with filenames and user-run commands; do not imply changes were applied.

@@ -11,7 +11,7 @@ First ask me to describe my business and which services I actually quote, in one
 
 The existing CSV importer works only with the five workshop items. If my business needs different services, propose a minimal new schema for items, units (hour, sqft, each, fixed, etc.), quantities and rates. Ask me to confirm how each line should be calculated. Modify the rate-card import, pricing engine, UI, and tests together, keeping price math deterministic and well tested.
 
-Do not invent my prices or assume raw costs are sale prices. Distinguish labor rates, material costs, markup, tax, allowances, and discounts if relevant. Highlight missing fields and unsupported pricing cases rather than guessing. Never automatically send quotes or publish customer-facing numbers without explicit review.
+Do not invent my prices or assume raw costs are sale prices. Distinguish labor rates, material costs, markup, tax, and allowances if relevant. Highlight missing fields and unsupported pricing cases rather than guessing. Never automatically send quotes or publish customer-facing numbers without explicit review.
 
 Keep data and pricing on the business-controlled side. Do not send my entire price sheet to a model by default; only share the minimum necessary scope and approved metadata. Provide an example import template based on my approved information. Explain edits in simple language.
 ```

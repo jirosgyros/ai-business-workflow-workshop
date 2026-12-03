@@ -19,17 +19,23 @@ function csvRows(text){
   return result;
 }
 export function parseRateCardCsv(text){
-  const rows=csvRows(text);if(rows.length!==6)throw new Error('Expected header and exactly five service rows.');
-  const header=rows.shift().map(s=>s.replace(/^\uFEFF/,'').toLowerCase());
-  if(header.join(',')!=='key,label,unit,rate')throw new Error('Headers must be key,label,unit,rate.');
+  if(typeof text==='string' && text.split(/\r?\n/)[0].includes(';') && !text.split(/\r?\n/)[0].includes(','))throw new Error('This file uses semicolons. Save it as "CSV (comma delimited)" and try again.');
+  // Spreadsheets often add empty columns on the right; ignore them.
+  const rows=csvRows(text).map(r=>{while(r.length>4&&r[r.length-1]==='')r=r.slice(0,-1);return r;});
+  if(rows.length!==6)throw new Error(`Expected a header row plus exactly five service rows, but found ${rows.length} rows. Keep only the five rows from the template: bathroom, kitchen, demolition, plumbing, electrical.`);
+  const header=rows.shift().map(s=>s.replace(/^\uFEFF/,'').trim().toLowerCase());
+  if(header.join(',')!=='key,label,unit,rate')throw new Error(`The first row must be exactly: key,label,unit,rate (found: ${header.join(',')}). Check for extra columns or a title row above the table.`);
   const card={};
   for(const cells of rows){
     if(cells.length!==4)throw new Error('Each row must have four columns.');
-    const [key,label,unit,rawRate]=cells;
-    if(!KEYS.includes(key)||card[key])throw new Error(`Unknown or duplicate key: ${key}`);
-    if(unit!==UNITS[key])throw new Error(`Expected ${UNITS[key]} unit for ${key}.`);
+    const [rawKey,label,rawUnit,rawMoney]=cells;
+    const key=rawKey.toLowerCase(),unit=rawUnit.toLowerCase();
+    // Allow $ and thousands commas that spreadsheets add ("$2,500"); 3+ decimals are still rejected.
+    const rawRate=rawMoney.replace(/^\$\s*/,'').replace(/,(?=\d{3}\b)/g,'');
+    if(!KEYS.includes(key)||card[key])throw new Error(`Unknown or duplicate key "${rawKey}". Keys must be bathroom, kitchen, demolition, plumbing, electrical, each once.`);
+    if(unit!==UNITS[key])throw new Error(`The unit for ${key} must be ${UNITS[key]} (found "${rawUnit}").`);
     if(!label || label.length>120)throw new Error(`Invalid label for ${key}.`);
-    if(!/^(?:\d+)(?:\.\d{1,2})?$/.test(rawRate))throw new Error(`Rate for ${key} must be a nonnegative number without $ or commas.`);
+    if(!/^(?:\d+)(?:\.\d{1,2})?$/.test(rawRate))throw new Error(`Rate for ${key} must be a positive number with at most 2 decimals (found "${rawMoney}").`);
     const rate=Number(rawRate);if(!Number.isFinite(rate)||rate>1000000)throw new Error(`Rate for ${key} is out of range.`);
     card[key]={label,unit,rate};
   }

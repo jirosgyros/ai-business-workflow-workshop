@@ -20,6 +20,6 @@ Expected: kitchen, 175, electrical true; manually review other flags before reca
 Load data/rate-card-template.csv; then modify a copy's bathroom rate to 200 and import it. Untick Demolition and Plumbing (they start ticked) to see the base price.
 Expected: a 100-square-foot bathroom base cost of $20,000, excluding optional line items.
 
-6. DISCOUNT GUARDRAIL
-Set discount to 35%.
-Expected after Prompt 03: requiresApproval true, visible manager review warning, and the relevant unit test passes.
+6. LARGE QUOTE GUARDRAIL
+Choose Kitchen, area 250, then calculate (total $39,700, over the $35,000 limit).
+Expected after Prompt 03: requiresApproval true, a red MANAGER APPROVAL REQUIRED warning, and the relevant unit test passes.

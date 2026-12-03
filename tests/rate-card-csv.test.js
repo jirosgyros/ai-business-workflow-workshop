@@ -17,3 +17,15 @@ test('rejects negative rate and wrong units',()=>{
   assert.throws(()=>parseRateCardCsv(base.replace('sqft,10','sqft,-10')),/Rate/);
   assert.throws(()=>parseRateCardCsv(base.replace('sqft,10','hours,10')),/unit/);
 });
+
+const base='key,label,unit,rate\nbathroom,Bath,sqft,175\nkitchen,Kitchen,sqft,155\ndemolition,Demo,fixed,1200\nplumbing,Plumb,fixed,2500\nelectrical,Elec,fixed,950\n';
+test('accepts spreadsheet quirks: $ and thousands commas, case, trailing empty columns',()=>{
+  const card=parseRateCardCsv(base.replace('fixed,2500','fixed,"$2,500"').replace('bathroom,','Bathroom,').replace(/sqft/g,'SqFt').split('\n').map(l=>l?l+',,':l).join('\n'));
+  assert.equal(card.plumbing.rate,2500);assert.equal(card.bathroom.rate,175);
+});
+test('gives plain-English errors for common spreadsheet mistakes',()=>{
+  assert.throws(()=>parseRateCardCsv(base.replace(/,/g,';')),/semicolons/);
+  assert.throws(()=>parseRateCardCsv(base+'flooring,Floor,sqft,10\n'),/found 7 rows/);
+  assert.throws(()=>parseRateCardCsv(base.replace('sqft,175','sqft,175.555')),/at most 2 decimals/);
+  assert.throws(()=>parseRateCardCsv(base.replace('sqft,175','sqft,-5')),/Rate for bathroom/);
+});
