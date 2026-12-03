@@ -1,4 +1,4 @@
-# One-hour workshop (including Q&A): Vibe coding for nontechnical attendees
+# One-hour workshop (including Q&A): Vibe coding for business owners
 
 **In the room you get at least 30 minutes of hands-on:** Prompt 00 (see the baseline), Prompt 01 (AI reads notes, in your chat), Prompt 03 (approval guardrail), Prompt 05 (test and improve), then Prompt 04 (your own pricing). No API keys needed. Anything unfinished is take-home. Setup is done before you arrive, see [SETUP.md](SETUP.md).
 

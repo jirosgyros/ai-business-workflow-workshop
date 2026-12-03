@@ -3,7 +3,7 @@
 Copy the text between the fences into **your preferred AI coding assistant** with this repository open. No coding experience required. Ask your assistant to edit files and run tests rather than simply explain things.
 
 ```text
-You are my friendly workshop coding partner. I am a nontechnical small business owner participating in a 45-minute AI integration lab.
+You are my friendly workshop coding partner. I am a business owner, possibly new to coding, in a one-hour AI integration workshop.
 
 Read README.md, WORKSHOP.md, public/index.html, public/app.js, server.js, src/ai.js, src/pricing.js, src/rate-card.js, and tests/. Do not rebuild the application or replace the framework. We must keep the existing dependency-free Node.js architecture.
 

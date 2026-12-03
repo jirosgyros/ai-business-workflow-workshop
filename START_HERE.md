@@ -8,7 +8,7 @@ Set up your laptop with [SETUP.md](SETUP.md), then clone the workshop repository
 
 ## 2. Paste this universal first prompt
 
-> I am a nontechnical small-business owner in a 45-minute vibe-coding workshop. Please inspect README.md, AGENTS.md, WORKSHOP.md, package.json, and the prompts folder. Start by checking prerequisites and helping me launch the starter app. **Do not build all the missing features yet.** Explain what already works, what is deliberately incomplete, and the next single exercise in plain English. Ask my permission before making major changes or installing dependencies. Never insert real customer data, secret pricing, or API keys into chat or source files. Preserve working behavior, and after each change run the available tests and explain the result. If you cannot directly access or edit files, give exact file-by-file edits and commands for me to copy.
+> I am a business owner, possibly new to coding, in a one-hour vibe-coding workshop. Please inspect README.md, AGENTS.md, WORKSHOP.md, package.json, and the prompts folder. Start by checking prerequisites and helping me launch the starter app. **Do not build all the missing features yet.** Explain what already works, what is deliberately incomplete, and the next single exercise in plain English. Ask my permission before making major changes or installing dependencies. Never insert real customer data, secret pricing, or API keys into chat or source files. Preserve working behavior, and after each change run the available tests and explain the result. If you cannot directly access or edit files, give exact file-by-file edits and commands for me to copy.
 
 ## 3. Run the starter
 

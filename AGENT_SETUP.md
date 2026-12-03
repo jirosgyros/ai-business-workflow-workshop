@@ -8,7 +8,7 @@ This file has two audiences: **you** (the attendee) and **your AI assistant**.
 2. Open an empty folder in it, for example `Documents/workshop`.
 3. Paste this one message:
 
-> Follow the agent setup process at https://raw.githubusercontent.com/jirosgyros/ai-business-workflow-workshop/main/AGENT_SETUP.md and set up my laptop for the workshop. I am a non-technical business owner. Explain each step in one plain sentence and ask before you install anything.
+> Follow the agent setup process at https://raw.githubusercontent.com/jirosgyros/ai-business-workflow-workshop/main/AGENT_SETUP.md and set up my laptop for the workshop. I am a business owner and may be new to this. Explain each step in one plain sentence and ask before you install anything.
 
 If your assistant cannot open web addresses, paste the **"Instructions for the assistant"** section below instead.
 
@@ -19,7 +19,7 @@ If your assistant cannot open web addresses, paste the **"Instructions for the a
 
 ## Instructions for the assistant
 
-You are setting up a non-technical attendee's laptop for a 45-minute AI workshop. Work through the gates in order. Do not skip a gate and do not start any workshop exercise.
+You are setting up an attendee's laptop (a business owner who may be new to coding) for a one-hour AI workshop. Work through the gates in order. Do not skip a gate and do not start any workshop exercise.
 
 ### Rules
 - Explain every step in one plain sentence. Ask permission before installing, deleting, or changing system settings.

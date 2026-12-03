@@ -1,6 +1,6 @@
 # Renovation Quote Lab — a mostly unfinished AI workshop project
 
-**For nontechnical small-business owners: download a partially built application, then use your preferred AI coding assistant to build the missing features with guided prompts.** The application is deliberately NOT finished.
+**For business owners at any experience level: get a partially built app, then use your preferred AI assistant to build the missing features with guided prompts.** The application is deliberately NOT finished.
 
 **New attendee? Begin with [`START_HERE.md`](START_HERE.md), which contains a universal prompt for any coding assistant.**
 

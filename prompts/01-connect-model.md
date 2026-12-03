@@ -3,7 +3,7 @@
 > Prerequisite: access to a model API. A paid ChatGPT/Claude/Gemini chat plan may **not** include API credits. If you don't have API access, follow the instructor's demonstration and do the other exercises.
 
 ```text
-Help me complete the unfinished AI interpretation step for this renovation quoting workshop. I am a nontechnical participant.
+Help me complete the unfinished AI interpretation step for this renovation quoting workshop. I may be new to coding.
 
 IMPORTANT: Keep the existing Node.js application and HTML UI. Do NOT introduce n8n, Zapier, hosted platforms, databases, Docker, local models, or a new front-end framework.
 
