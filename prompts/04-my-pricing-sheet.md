@@ -5,7 +5,7 @@ The starter includes **data/rate-card-template.csv**, which you can replace with
 If you have Excel or Google Sheets: **make a copy**, remove confidential information, and export just the relevant tab as CSV. Do NOT paste customer financial or confidential pricing information into a public chat or upload it to a coding assistant without company permission.
 
 ```text
-Help me adapt this renovation quoting prototype to my business and my OWN pricing structure. I am not a developer.
+Help me adapt this renovation quoting prototype to my business and my OWN pricing structure. I may be new to coding.
 
 First ask me to describe my business and which services I actually quote, in one short question. Then help me identify the rate sheet columns and units, but DO NOT assume all businesses charge per square foot.
 
