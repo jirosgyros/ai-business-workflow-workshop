@@ -1,4 +1,6 @@
-# 45-minute workshop — Vibe coding for nontechnical attendees
+# One-hour workshop (including Q&A): Vibe coding for nontechnical attendees
+
+**In the room you get at least 30 minutes of hands-on:** Prompt 00 (see the baseline), Prompt 01 (AI reads notes, in your chat), Prompt 03 (approval guardrail), Prompt 05 (test and improve), then Prompt 04 (your own pricing). No API keys needed. Anything unfinished is take-home. Setup is done before you arrive, see [SETUP.md](SETUP.md).
 
 **What attendees do:** Open a partially built renovation quoting app, copy a series of prompts into their preferred AI coding assistant, review changes, run tests, and adapt the workflow. Not everyone must finish every step.
 
@@ -6,20 +8,22 @@
 
 **What attendees build:** A real provider-specific AI interpreter, AI-to-form mapping, policy guardrail, and a repeatable test/improve habit. Real website form integration, PDF proposals, saved quotes, and fully flexible pricing are **follow-on exercises**, not covertly completed features.
 
-**Bring:** Laptop, Node.js 20+, a browser, an AI coding assistant capable of editing project files, and (optional) an API key for OpenAI/Anthropic/Gemini. A chat subscription does not always grant API access. Use sample data. No automation SaaS required.
+**Bring:** Laptop, Node.js 20+, a browser, and an AI assistant (a chat tab is enough; one that edits project files is better). No API key. Use sample data. No automation SaaS required.
 
-## Pacing
+## Full prompt path (take-home pacing)
+
+The table below is the full build. In the one-hour session, work in this order: 00, 01 (chat), 03, 05, then 04.
 
 | Time | Activity | Prompt | Milestone |
 |---|---|---|---|
 | 0–3 | Download repo, run app, meet the scaffold | `00-orientation.md` | Basic estimate works |
-| 3–15 | Select provider and connect real interpretation API | `01-connect-model.md` | Model returns structured scope (or clear credentials warning) |
+| 3–15 | Let your chat AI read the notes and fill the form | `01-interpret-in-chat.md` | Correct fields from a messy request, no keys |
 | 15–23 | Apply extracted fields to quote form | `02-map-fields.md` | AI suggests editable project fields |
 | 23–30 | Implement approval guardrail | `03-guardrails.md` | 35% discount is flagged, failing test passes |
 | 30–37 | Test tricky inputs and log a failure | `05-test-improve.md` | Clear pass/fail evidence |
 | 37–45 | Adapt pricing sheet or instructor-led demo of customization | `04-my-pricing-sheet.md` | Upload renamed example rates; outline schema changes |
 
-**Instructor contingency:** If network/API onboarding takes too long, use one working instructor-configured provider on the projector. Participants can still complete steps 03 and 04 without their own API credentials. Do not distribute a shared API key.
+**Instructor contingency:** If the network is slow, show the instructor app on the projector and let attendees follow in their own chat. Never distribute a shared API key.
 
 ## Honest limitations
 

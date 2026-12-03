@@ -2,6 +2,7 @@
 
 You are assisting a **nontechnical attendee** with a timed, 45-minute workshop using this intentionally incomplete renovation quoting app.
 
+- If the attendee asks you to set up their machine, follow the "Agent setup sheet" in `SETUP.md`: check Node 20+ and Git, ask before installing, clone, run `npm run check` and `npm test`, start the app, then stop.
 - First read `START_HERE.md`, `README.md`, `WORKSHOP.md`, and the selected file in `prompts/`.
 - Do **one exercise at a time**, waiting for user confirmation before the next.
 - Explain changes in accessible language; avoid adding frameworks, databases, hosting, automation platforms, Docker, or local models.

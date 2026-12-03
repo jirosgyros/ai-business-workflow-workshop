@@ -6,13 +6,13 @@
 
 ## Start here (3 minutes)
 
-1. Install Node.js 20+ and Git. From the workshop repository page, select **Code → HTTPS** and copy the clone URL. Run `git clone <clone-url>` with that URL, then `cd ai-business-workflow-workshop`. Open the folder in your editor.
+1. Follow [`SETUP.md`](SETUP.md) (or hand [`AGENT_SETUP.md`](AGENT_SETUP.md) to your AI assistant) to install Node.js 20+, Git, and an editor (it also has a paste-in setup prompt for your AI assistant). Then: From the workshop repository page, select **Code → HTTPS** and copy the clone URL. Run `git clone <clone-url>` with that URL, then `cd ai-business-workflow-workshop`. Open the folder in your editor.
 2. Open a terminal in this folder and run `npm start`.
 3. Visit `http://localhost:3000` in a browser.
 4. Copy the content of `prompts/00-orientation.md` into your coding assistant, then follow `WORKSHOP.md`.
 5. Run `npm run check` and `npm test` to confirm the starter baseline. Both should pass. Run `npm run test:workshop` to see the intentionally failing approval exercise.
 
-No n8n, Zapier, Docker, local AI model, cloud hosting, or new platform subscriptions required. **A frontier model API is optional but required to complete live AI extraction**. AI chat subscriptions may not include API credits. Use sample data if you do not have approved API access.
+No n8n, Zapier, Docker, local AI model, cloud hosting, API keys, or new platform subscriptions required. The AI step happens in the chat assistant you already use. (Wiring the app to a model API is an optional later exercise.)
 
 ## What already works
 
@@ -28,11 +28,15 @@ No n8n, Zapier, Docker, local AI model, cloud hosting, or new platform subscript
 | Prompt | Time | Missing functionality |
 |---|---:|---|
 | `00-orientation.md` | 3 min | Run starter + inspect what works |
-| `01-connect-model.md` | 12 min | Connect OpenAI **or** Anthropic **or** Gemini API to `src/ai.js` |
+| `01-interpret-in-chat.md` | 8 min | Let your chat AI read messy notes and fill the form (no keys) |
 | `02-map-fields.md` | 8 min | Put model output into editable form fields |
 | `03-guardrails.md` | 7 min | Enforce human-approval discount policy |
 | `05-test-improve.md` | 7 min | Add testing, catch a failure, improve and retest |
 | `04-my-pricing-sheet.md` | 8 min | Adapt CSV rate card to your business (begin in class; finish afterward if complex) |
+
+## Make it yours
+
+See [`MAKE-IT-YOURS.md`](MAKE-IT-YOURS.md) for three levels of change, from editing the rate card to adapting the app to your own business.
 
 ## Use your own pricing sheet
 
