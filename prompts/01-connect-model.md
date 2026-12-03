@@ -7,7 +7,7 @@ Help me complete the unfinished AI interpretation step for this renovation quoti
 
 IMPORTANT: Keep the existing Node.js application and HTML UI. Do NOT introduce n8n, Zapier, hosted platforms, databases, Docker, local models, or a new front-end framework.
 
-Ask me to select ONE provider: OpenAI API, Anthropic API, or Google Gemini API. Implement the selected provider in src/ai.js, using a current documented API interface. You may use native Node fetch. Do not change provider-specific interfaces without checking documentation. Put provider, model name and key in environment variables; do not put keys in browser code, logs, git or prompts. Explain setup in plain English and show how I can safely configure the variables.
+Ask me to select ONE provider: OpenAI API, Anthropic API, or Google Gemini API. Implement the selected provider in src/ai.js, using a current documented API interface. You may use native Node fetch. Do not change provider-specific interfaces without checking documentation. Put provider, model name and key in environment variables; do not put keys in browser code, logs, git or prompts. Explain setup in plain English and show how I can safely configure the variables. npm start does not load .env by itself, so tell me the exact command to run the app with it (node --env-file=.env server.js).
 
 Given discovery notes, return validated JSON with exactly these keys:
   project: 'bathroom' | 'kitchen' | null

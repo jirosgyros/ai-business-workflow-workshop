@@ -59,7 +59,7 @@ The correct project address, and the only one:
    npm run check
    npm start
    ```
-   `npm run check` should end with "Baseline tests: PASS".
+   `npm run check` should print "Baseline tests: PASS".
 7. Open http://localhost:3000 in your browser. Enter a bathroom with 100 square feet and calculate a quote. Stop the app with `Ctrl+C`.
 
 If steps 6 and 7 work, you are ready. You do not need an API key. The AI part happens in the chat assistant you already use.
@@ -74,7 +74,7 @@ If steps 6 and 7 work, you are ready. You do not need an API key. The AI part ha
 | `Port 3000 is in use` or `EADDRINUSE` | Close any other copy of the app, or run `set PORT=3001 && npm start` (Windows Command Prompt) or `PORT=3001 npm start` (Mac) and open port 3001 |
 | `git clone` says repository not found | Check the address character by character. If it is still wrong, download the ZIP |
 | Corporate laptop blocks installs | Ask IT for Node.js LTS, or pair with a neighbor |
-| `npm test` shows 1 failure after you run `npm run test:workshop` | Expected. That test is the guardrail exercise |
+| `npm run test:workshop` shows 1 failure | Expected until Prompt 03. That test is the guardrail exercise. `npm test` should always pass |
 
 Still stuck? Do not keep trying random fixes from the internet. Raise your hand at the workshop, or paste the exact error into your assistant and ask for one safe fix at a time.
 

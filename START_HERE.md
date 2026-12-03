@@ -16,7 +16,7 @@ From this directory, run `npm run check`, then `npm start`, and open http://loca
 
 ## 4. Follow the prompts in order
 
-`prompts/00-orientation.md`, `01-connect-model.md`, `02-map-fields.md`, `03-guardrails.md`, `05-test-improve.md`, `04-my-pricing-sheet.md`.
+`prompts/00-orientation.md`, `01-interpret-in-chat.md`, `03-guardrails.md`, `05-test-improve.md`, `04-my-pricing-sheet.md`. Optional take-home: `01-connect-model.md` and `02-map-fields.md` (need an API key).
 
 **No API key needed.** The AI step happens in your own chat assistant. Connecting the app to a model API is an optional later exercise.
 

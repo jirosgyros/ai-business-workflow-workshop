@@ -6,7 +6,7 @@
 
 **What is already built:** Single working web page; manual intake; sample rate card; deterministic estimate calculator; CSV rate card import; draft JSON download; starter tests.
 
-**What attendees build:** A real provider-specific AI interpreter, AI-to-form mapping, policy guardrail, and a repeatable test/improve habit. Real website form integration, PDF proposals, saved quotes, and fully flexible pricing are **follow-on exercises**, not covertly completed features.
+**What attendees build:** A policy guardrail, a repeatable test/improve habit, and an AI step done in their own chat. Optional take-home: a real provider-specific AI interpreter and AI-to-form mapping (these need an API key). Real website form integration, PDF proposals, saved quotes, and fully flexible pricing are **follow-on exercises**, not covertly completed features.
 
 **Bring:** Laptop, Node.js 20+, a browser, and an AI assistant (a chat tab is enough; one that edits project files is better). No API key. Use sample data. No automation SaaS required.
 
