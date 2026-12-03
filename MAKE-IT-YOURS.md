@@ -29,7 +29,7 @@ Pick one rule from your business and write it as a sentence, for example "Discou
 - Then paste this to your assistant:
 
 ```text
-Change the self-approved discount limit in src/rate-card.js from 10 to [YOUR NUMBER]. Add tests that check just below, exactly at, and just above the new limit. Run npm test and show me the real output. Change nothing else.
+Change the self-approved discount limit in src/rate-card.js from 10 to [YOUR NUMBER]. Add tests that check just below, exactly at, and just above the new limit, and update any existing tests that assumed the old limit of 10 (for example the 10 and 10.01 boundary test). Run npm test and show me the real output. Change nothing else except those tests.
 ```
 
 ## Level 3: change what is being quoted (take-home)

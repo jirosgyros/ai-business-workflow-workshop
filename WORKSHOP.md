@@ -16,12 +16,12 @@ The table below is the full build. In the one-hour session, work in this order: 
 
 | Time | Activity | Prompt | Milestone |
 |---|---|---|---|
-| 0–3 | Download repo, run app, meet the scaffold | `00-orientation.md` | Basic estimate works |
-| 3–15 | Let your chat AI read the notes and fill the form | `01-interpret-in-chat.md` | Correct fields from a messy request, no keys |
-| 15–23 | Apply extracted fields to quote form | `02-map-fields.md` | AI suggests editable project fields |
-| 23–30 | Implement approval guardrail | `03-guardrails.md` | 35% discount is flagged, failing test passes |
-| 30–37 | Test tricky inputs and log a failure | `05-test-improve.md` | Clear pass/fail evidence |
-| 37–45 | Adapt pricing sheet or instructor-led demo of customization | `04-my-pricing-sheet.md` | Upload renamed example rates; outline schema changes |
+| 0–3 | Run app, meet the scaffold | `00-orientation.md` | Basic estimate works |
+| 3–11 | Let your chat AI read the notes and fill the form | `01-interpret-in-chat.md` | Correct fields from a messy request, no keys |
+| 11–21 | Implement approval guardrail | `03-guardrails.md` | 35% discount is flagged, failing test passes |
+| 21–29 | Test tricky inputs and log a failure | `05-test-improve.md` | Clear pass/fail evidence |
+| 29–37 | Adapt pricing sheet or change one rule | `04-my-pricing-sheet.md` | Upload renamed example rates; outline schema changes |
+| Take-home | Connect a model and map fields (needs an API key) | `01-connect-model.md`, `02-map-fields.md` | AI suggests editable project fields |
 
 **Instructor contingency:** If the network is slow, show the instructor app on the projector and let attendees follow in their own chat. Never distribute a shared API key.
 
